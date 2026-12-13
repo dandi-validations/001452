@@ -1,0 +1,426 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:50:16,457 [    INFO] Validating 370 files
+2026-12-13 04:50:28,177 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:28,207 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:28,873 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:29,177 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:29,238 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:29,631 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:29,703 [    INFO] [1/370] sub-57/sub-57_ses-20250516T215300_icephys.nwb: 1 issue
+2026-12-13 04:50:29,703 [    INFO] [2/370] sub-89/sub-89_ses-20250516T215323_icephys.nwb: 1 issue
+2026-12-13 04:50:30,514 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:30,604 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:50:32,015 [    INFO] [3/370] sub-33/sub-33_ses-20250516T215152_icephys.nwb: 1 issue
+2026-12-13 04:50:32,370 [    INFO] [4/370] sub-33/sub-33_ses-20250516T215003_icephys.nwb: 1 issue
+2026-12-13 04:50:32,461 [    INFO] [5/370] sub-33/sub-33_ses-20250516T214347_icephys.nwb: 1 issue
+2026-12-13 04:50:32,804 [    INFO] [6/370] sub-33/sub-33_ses-20250516T214818_icephys.nwb: 1 issue
+2026-12-13 04:50:33,340 [    INFO] [7/370] sub-12/sub-12_ses-20250516T215223_icephys.nwb: 1 issue
+2026-12-13 04:50:33,723 [    INFO] [8/370] sub-12/sub-12_ses-20250516T214254_icephys.nwb: 1 issue
+2026-12-13 04:50:34,096 [    INFO] [9/370] sub-12/sub-12_ses-20250516T214905_icephys.nwb: 1 issue
+2026-12-13 04:50:39,749 [    INFO] [10/370] sub-12/sub-12_ses-20250516T215101_icephys.nwb: 1 issue
+2026-12-13 04:50:39,897 [    INFO] [11/370] sub-4/sub-4_ses-20250516T214844_icephys.nwb: 1 issue
+2026-12-13 04:50:39,902 [    INFO] [12/370] sub-12/sub-12_ses-20250516T214727_icephys.nwb: 1 issue
+2026-12-13 04:50:40,366 [    INFO] [13/370] sub-4/sub-4_ses-20250516T214706_icephys.nwb: 1 issue
+2026-12-13 04:50:41,179 [    INFO] [14/370] sub-4/sub-4_ses-20250516T215041_icephys.nwb: 1 issue
+2026-12-13 04:50:41,295 [    INFO] [15/370] sub-4/sub-4_ses-20250516T214234_icephys.nwb: 1 issue
+2026-12-13 04:50:42,367 [    INFO] [16/370] sub-17/sub-17_ses-20250516T214919_icephys.nwb: 1 issue
+2026-12-13 04:50:42,397 [    INFO] [17/370] sub-17/sub-17_ses-20250516T215113_icephys.nwb: 1 issue
+2026-12-13 04:50:42,534 [    INFO] [18/370] sub-17/sub-17_ses-20250516T215225_icephys.nwb: 2 issues
+2026-12-13 04:50:47,772 [    INFO] [19/370] sub-17/sub-17_ses-20250516T214739_icephys.nwb: 1 issue
+2026-12-13 04:50:48,070 [    INFO] [20/370] sub-17/sub-17_ses-20250516T214306_icephys.nwb: 1 issue
+2026-12-13 04:50:48,492 [    INFO] [21/370] sub-5/sub-5_ses-20250516T214846_icephys.nwb: 1 issue
+2026-12-13 04:50:49,171 [    INFO] [22/370] sub-5/sub-5_ses-20250516T214236_icephys.nwb: 1 issue
+2026-12-13 04:50:49,518 [    INFO] [23/370] sub-5/sub-5_ses-20250516T215044_icephys.nwb: 1 issue
+2026-12-13 04:50:50,521 [    INFO] [24/370] sub-5/sub-5_ses-20250516T214708_icephys.nwb: 1 issue
+2026-12-13 04:50:50,615 [    INFO] [25/370] sub-36/sub-36_ses-20250516T215159_icephys.nwb: 1 issue
+2026-12-13 04:50:50,799 [    INFO] [26/370] sub-36/sub-36_ses-20250516T214825_icephys.nwb: 1 issue
+2026-12-13 04:50:52,409 [    INFO] [27/370] sub-81/sub-81_ses-20250516T215314_icephys.nwb: 1 issue
+2026-12-13 04:50:54,162 [    INFO] [28/370] sub-25/sub-25_ses-20250516T215232_icephys.nwb: 1 issue
+2026-12-13 04:50:56,042 [    INFO] [29/370] sub-36/sub-36_ses-20250516T215012_icephys.nwb: 1 issue
+2026-12-13 04:50:56,044 [    INFO] [30/370] sub-36/sub-36_ses-20250516T214354_icephys.nwb: 1 issue
+2026-12-13 04:50:57,078 [    INFO] [31/370] sub-25/sub-25_ses-20250516T215132_icephys.nwb: 1 issue
+2026-12-13 04:50:57,148 [    INFO] [32/370] sub-25/sub-25_ses-20250516T214758_icephys.nwb: 1 issue
+2026-12-13 04:50:58,255 [    INFO] [33/370] sub-25/sub-25_ses-20250516T214940_icephys.nwb: 1 issue
+2026-12-13 04:50:58,558 [    INFO] [34/370] sub-25/sub-25_ses-20250516T214328_icephys.nwb: 1 issue
+2026-12-13 04:50:59,871 [    INFO] [35/370] sub-19/sub-19_ses-20250516T214744_icephys.nwb: 1 issue
+2026-12-13 04:51:03,534 [    INFO] [36/370] sub-2/sub-2_ses-20250516T215219_icephys.nwb: 1 issue
+2026-12-13 04:51:03,769 [    INFO] [37/370] sub-19/sub-19_ses-20250516T214925_icephys.nwb: 1 issue
+2026-12-13 04:51:04,055 [    INFO] [38/370] sub-19/sub-19_ses-20250516T214311_icephys.nwb: 1 issue
+2026-12-13 04:51:04,197 [    INFO] [39/370] sub-19/sub-19_ses-20250516T215117_icephys.nwb: 1 issue
+2026-12-13 04:51:04,728 [    INFO] [40/370] sub-32/sub-32_ses-20250516T214815_icephys.nwb: 1 issue
+2026-12-13 04:51:04,771 [    INFO] [41/370] sub-32/sub-32_ses-20250516T215149_icephys.nwb: 1 issue
+2026-12-13 04:51:05,990 [    INFO] [42/370] sub-32/sub-32_ses-20250516T214344_icephys.nwb: 1 issue
+2026-12-13 04:51:06,115 [    INFO] [43/370] sub-32/sub-32_ses-20250516T215000_icephys.nwb: 1 issue
+2026-12-13 04:51:11,246 [    INFO] [44/370] sub-2/sub-2_ses-20250516T214229_icephys.nwb: 1 issue
+2026-12-13 04:51:11,304 [    INFO] [45/370] sub-2/sub-2_ses-20250516T214839_icephys.nwb: 1 issue
+2026-12-13 04:51:11,588 [    INFO] [46/370] sub-2/sub-2_ses-20250516T214700_icephys.nwb: 1 issue
+2026-12-13 04:51:12,418 [    INFO] [47/370] sub-2/sub-2_ses-20250516T215036_icephys.nwb: 1 issue
+2026-12-13 04:51:12,422 [    INFO] [48/370] sub-16/sub-16_ses-20250516T214917_icephys.nwb: 1 issue
+2026-12-13 04:51:12,535 [    INFO] [49/370] sub-16/sub-16_ses-20250516T214736_icephys.nwb: 1 issue
+2026-12-13 04:51:13,638 [    INFO] [50/370] sub-16/sub-16_ses-20250516T215110_icephys.nwb: 1 issue
+2026-12-13 04:51:13,941 [    INFO] [51/370] sub-16/sub-16_ses-20250516T214304_icephys.nwb: 1 issue
+2026-12-13 04:51:15,221 [    INFO] [52/370] sub-65/sub-65_ses-20250516T215304_icephys.nwb: 1 issue
+2026-12-13 04:51:15,318 [    INFO] [53/370] sub-87/sub-87_ses-20250516T215320_icephys.nwb: 1 issue
+2026-12-13 04:51:19,040 [    INFO] [54/370] sub-7/sub-7_ses-20250516T214242_icephys.nwb: 1 issue
+2026-12-13 04:51:20,206 [    INFO] [55/370] sub-7/sub-7_ses-20250516T214713_icephys.nwb: 1 issue
+2026-12-13 04:51:20,211 [    INFO] [56/370] sub-7/sub-7_ses-20250516T214852_icephys.nwb: 1 issue
+2026-12-13 04:51:20,664 [    INFO] [57/370] sub-7/sub-7_ses-20250516T215048_icephys.nwb: 1 issue
+2026-12-13 04:51:21,647 [    INFO] [58/370] sub-23/sub-23_ses-20250516T214323_icephys.nwb: 1 issue
+2026-12-13 04:51:21,664 [    INFO] [59/370] sub-23/sub-23_ses-20250516T215127_icephys.nwb: 1 issue
+2026-12-13 04:51:23,128 [    INFO] [60/370] sub-23/sub-23_ses-20250516T214754_icephys.nwb: 1 issue
+2026-12-13 04:51:23,560 [    INFO] [61/370] sub-23/sub-23_ses-20250516T214935_icephys.nwb: 1 issue
+2026-12-13 04:51:24,237 [    INFO] [62/370] sub-43/sub-43_ses-20250516T215248_icephys.nwb: 2 issues
+2026-12-13 04:51:25,461 [    INFO] [63/370] sub-82/sub-82_ses-20250516T215316_icephys.nwb: 1 issue
+2026-12-13 04:51:26,516 [    INFO] [64/370] sub-34/sub-34_ses-20250516T214821_icephys.nwb: 1 issue
+2026-12-13 04:51:27,021 [    INFO] [65/370] sub-41/sub-41_ses-20250516T215247_icephys.nwb: 2 issues
+2026-12-13 04:51:27,636 [    INFO] [66/370] sub-34/sub-34_ses-20250516T215006_icephys.nwb: 1 issue
+2026-12-13 04:51:27,846 [    INFO] [67/370] sub-83/sub-83_ses-20250516T215317_icephys.nwb: 1 issue
+2026-12-13 04:51:28,234 [    INFO] [68/370] sub-34/sub-34_ses-20250516T214349_icephys.nwb: 1 issue
+2026-12-13 04:51:28,580 [    INFO] [69/370] sub-34/sub-34_ses-20250516T215154_icephys.nwb: 1 issue
+2026-12-13 04:51:30,214 [    INFO] [70/370] sub-95/sub-95_ses-20250516T215327_icephys.nwb: 1 issue
+2026-12-13 04:51:31,087 [    INFO] [71/370] sub-41/sub-41_ses-20250516T215025_icephys.nwb: 1 issue
+2026-12-13 04:51:31,366 [    INFO] [72/370] sub-66/sub-66_ses-20250516T215306_icephys.nwb: 1 issue
+2026-12-13 04:51:31,545 [    INFO] [73/370] sub-67/sub-67_ses-20250516T215308_icephys.nwb: 1 issue
+2026-12-13 04:51:35,148 [    INFO] [74/370] sub-39/sub-39_ses-20250516T215243_icephys.nwb: 1 issue
+2026-12-13 04:51:36,368 [    INFO] [75/370] sub-13/sub-13_ses-20250516T214909_icephys.nwb: 1 issue
+2026-12-13 04:51:36,524 [    INFO] [76/370] sub-13/sub-13_ses-20250516T214256_icephys.nwb: 1 issue
+2026-12-13 04:51:36,608 [    INFO] [77/370] sub-13/sub-13_ses-20250516T215103_icephys.nwb: 1 issue
+2026-12-13 04:51:38,633 [    INFO] [78/370] sub-13/sub-13_ses-20250516T214729_icephys.nwb: 1 issue
+2026-12-13 04:51:38,782 [    INFO] [79/370] sub-11/sub-11_ses-20250516T215222_icephys.nwb: 1 issue
+2026-12-13 04:51:38,881 [    INFO] [80/370] sub-39/sub-39_ses-20250516T215021_icephys.nwb: 1 issue
+2026-12-13 04:51:39,457 [    INFO] [81/370] sub-11/sub-11_ses-20250516T215058_icephys.nwb: 1 issue
+2026-12-13 04:51:39,574 [    INFO] [82/370] sub-39/sub-39_ses-20250516T215208_icephys.nwb: 1 issue
+2026-12-13 04:51:42,997 [    INFO] [83/370] sub-40/sub-40_ses-20250516T215245_icephys.nwb: 1 issue
+2026-12-13 04:51:44,381 [    INFO] [84/370] sub-11/sub-11_ses-20250516T214903_icephys.nwb: 1 issue
+2026-12-13 04:51:44,744 [    INFO] [85/370] sub-11/sub-11_ses-20250516T214252_icephys.nwb: 1 issue
+2026-12-13 04:51:44,797 [    INFO] [86/370] sub-11/sub-11_ses-20250516T214724_icephys.nwb: 1 issue
+2026-12-13 04:51:46,555 [    INFO] [87/370] sub-3/sub-3_ses-20250516T214703_icephys.nwb: 1 issue
+2026-12-13 04:51:46,889 [    INFO] [88/370] sub-3/sub-3_ses-20250516T214841_icephys.nwb: 1 issue
+2026-12-13 04:51:47,605 [    INFO] [89/370] sub-3/sub-3_ses-20250516T215039_icephys.nwb: 1 issue
+2026-12-13 04:51:47,789 [    INFO] [90/370] sub-3/sub-3_ses-20250516T214232_icephys.nwb: 1 issue
+2026-12-13 04:51:48,806 [    INFO] [91/370] sub-96/sub-96_ses-20250516T215328_icephys.nwb: 1 issue
+2026-12-13 04:51:51,053 [    INFO] [92/370] sub-40/sub-40_ses-20250516T215212_icephys.nwb: 1 issue
+2026-12-13 04:51:51,757 [    INFO] [93/370] sub-27/sub-27_ses-20250516T215235_icephys.nwb: 1 issue
+2026-12-13 04:51:52,273 [    INFO] [94/370] sub-40/sub-40_ses-20250516T215023_icephys.nwb: 1 issue
+2026-12-13 04:51:52,589 [    INFO] [95/370] sub-27/sub-27_ses-20250516T214332_icephys.nwb: 1 issue
+2026-12-13 04:51:54,506 [    INFO] [96/370] sub-27/sub-27_ses-20250516T214803_icephys.nwb: 1 issue
+2026-12-13 04:51:54,667 [    INFO] [97/370] sub-27/sub-27_ses-20250516T215137_icephys.nwb: 1 issue
+2026-12-13 04:51:55,925 [    INFO] [98/370] sub-27/sub-27_ses-20250516T214946_icephys.nwb: 1 issue
+2026-12-13 04:51:56,271 [    INFO] [99/370] sub-1/sub-1_ses-20250516T215217_icephys.nwb: 1 issue
+2026-12-13 04:51:56,657 [    INFO] [100/370] sub-1/sub-1_ses-20250516T214836_icephys.nwb: 1 issue
+2026-12-13 04:51:58,581 [    INFO] [101/370] sub-49/sub-49_ses-20250516T215254_icephys.nwb: 1 issue
+2026-12-13 04:51:58,629 [    INFO] [102/370] sub-50/sub-50_ses-20250516T215256_icephys.nwb: 1 issue
+2026-12-13 04:51:58,650 [    INFO] [103/370] sub-1/sub-1_ses-20250516T215034_icephys.nwb: 1 issue
+2026-12-13 04:51:59,731 [    INFO] [104/370] sub-77/sub-77_ses-20250516T215312_icephys.nwb: 1 issue
+2026-12-13 04:51:59,985 [    INFO] [105/370] sub-1/sub-1_ses-20250516T214227_icephys.nwb: 1 issue
+2026-12-13 04:52:00,762 [    INFO] [106/370] sub-1/sub-1_ses-20250516T214658_icephys.nwb: 1 issue
+2026-12-13 04:52:04,357 [    INFO] [107/370] sub-10/sub-10_ses-20250516T214249_icephys.nwb: 1 issue
+2026-12-13 04:52:04,357 [    INFO] [108/370] sub-10/sub-10_ses-20250516T214859_icephys.nwb: 1 issue
+2026-12-13 04:52:06,520 [    INFO] [109/370] sub-10/sub-10_ses-20250516T214720_icephys.nwb: 1 issue
+2026-12-13 04:52:07,830 [    INFO] [110/370] sub-10/sub-10_ses-20250516T215056_icephys.nwb: 1 issue
+2026-12-13 04:52:08,059 [    INFO] [111/370] sub-6/sub-6_ses-20250516T214711_icephys.nwb: 1 issue
+2026-12-13 04:52:08,610 [    INFO] [112/370] sub-6/sub-6_ses-20250516T214849_icephys.nwb: 1 issue
+2026-12-13 04:52:09,016 [    INFO] [113/370] sub-6/sub-6_ses-20250516T214240_icephys.nwb: 1 issue
+2026-12-13 04:52:09,052 [    INFO] [114/370] sub-6/sub-6_ses-20250516T215046_icephys.nwb: 1 issue
+2026-12-13 04:52:11,993 [    INFO] [115/370] sub-18/sub-18_ses-20250516T215227_icephys.nwb: 1 issue
+2026-12-13 04:52:12,069 [    INFO] [116/370] sub-18/sub-18_ses-20250516T214308_icephys.nwb: 1 issue
+2026-12-13 04:52:12,269 [    INFO] [117/370] sub-18/sub-18_ses-20250516T214922_icephys.nwb: 1 issue
+2026-12-13 04:52:12,298 [    INFO] [118/370] sub-47/sub-47_ses-20250516T215252_icephys.nwb: 1 issue
+2026-12-13 04:52:12,616 [    INFO] [119/370] sub-46/sub-46_ses-20250516T215250_icephys.nwb: 2 issues
+2026-12-13 04:52:12,868 [    INFO] [120/370] sub-53/sub-53_ses-20250516T215258_icephys.nwb: 1 issue
+2026-12-13 04:52:14,021 [    INFO] [121/370] sub-18/sub-18_ses-20250516T215115_icephys.nwb: 1 issue
+2026-12-13 04:52:15,920 [    INFO] [122/370] sub-102/sub-102_ses-20250516T215334_icephys.nwb: 1 issue
+2026-12-13 04:52:15,958 [    INFO] [123/370] sub-18/sub-18_ses-20250516T214741_icephys.nwb: 1 issue
+2026-12-13 04:52:18,768 [    INFO] [124/370] sub-20/sub-20_ses-20250516T215229_icephys.nwb: 2 issues
+2026-12-13 04:52:20,021 [    INFO] [125/370] sub-97/sub-97_ses-20250516T215330_icephys.nwb: 1 issue
+2026-12-13 04:52:20,559 [    INFO] [126/370] sub-20/sub-20_ses-20250516T215120_icephys.nwb: 1 issue
+2026-12-13 04:52:20,663 [    INFO] [127/370] sub-20/sub-20_ses-20250516T214928_icephys.nwb: 1 issue
+2026-12-13 04:52:21,834 [    INFO] [128/370] sub-20/sub-20_ses-20250516T214314_icephys.nwb: 1 issue
+2026-12-13 04:52:24,015 [    INFO] [129/370] sub-20/sub-20_ses-20250516T214746_icephys.nwb: 1 issue
+2026-12-13 04:52:24,311 [    INFO] [130/370] sub-37/sub-37_ses-20250516T214828_icephys.nwb: 1 issue
+2026-12-13 04:52:24,496 [    INFO] [131/370] sub-92/sub-92_ses-20250516T215325_icephys.nwb: 1 issue
+2026-12-13 04:52:24,724 [    INFO] [132/370] sub-37/sub-37_ses-20250516T215203_icephys.nwb: 1 issue
+2026-12-13 04:52:26,183 [    INFO] [133/370] sub-37/sub-37_ses-20250516T215016_icephys.nwb: 1 issue
+2026-12-13 04:52:28,961 [    INFO] [134/370] sub-24/sub-24_ses-20250516T214756_icephys.nwb: 1 issue
+2026-12-13 04:52:29,807 [    INFO] [135/370] sub-24/sub-24_ses-20250516T214325_icephys.nwb: 1 issue
+2026-12-13 04:52:31,932 [    INFO] [136/370] sub-24/sub-24_ses-20250516T215130_icephys.nwb: 1 issue
+2026-12-13 04:52:32,180 [    INFO] [137/370] sub-28/sub-28_ses-20250516T214949_icephys.nwb: 1 issue
+2026-12-13 04:52:32,253 [    INFO] [138/370] sub-24/sub-24_ses-20250516T214938_icephys.nwb: 1 issue
+2026-12-13 04:52:32,557 [    INFO] [139/370] sub-28/sub-28_ses-20250516T215140_icephys.nwb: 1 issue
+2026-12-13 04:52:32,819 [    INFO] [140/370] sub-28/sub-28_ses-20250516T214806_icephys.nwb: 1 issue
+2026-12-13 04:52:34,141 [    INFO] [141/370] sub-28/sub-28_ses-20250516T214335_icephys.nwb: 1 issue
+2026-12-13 04:52:36,175 [    INFO] [142/370] sub-35/sub-35_ses-20250516T215241_icephys.nwb: 1 issue
+2026-12-13 04:52:36,467 [    INFO] [143/370] sub-38/sub-38_ses-20250516T214830_icephys.nwb: 1 issue
+2026-12-13 04:52:37,397 [    INFO] [144/370] sub-38/sub-38_ses-20250516T215205_icephys.nwb: 1 issue
+2026-12-13 04:52:39,303 [    INFO] [145/370] sub-38/sub-38_ses-20250516T215018_icephys.nwb: 1 issue
+2026-12-13 04:52:40,099 [    INFO] [146/370] sub-35/sub-35_ses-20250516T214352_icephys.nwb: 1 issue
+2026-12-13 04:52:40,462 [    INFO] [147/370] sub-35/sub-35_ses-20250516T215008_icephys.nwb: 1 issue
+2026-12-13 04:52:40,885 [    INFO] [148/370] sub-35/sub-35_ses-20250516T214823_icephys.nwb: 1 issue
+2026-12-13 04:52:41,615 [    INFO] [149/370] sub-35/sub-35_ses-20250516T215157_icephys.nwb: 1 issue
+2026-12-13 04:52:43,681 [    INFO] [150/370] sub-30/sub-30_ses-20250516T215237_icephys.nwb: 1 issue
+2026-12-13 04:52:44,021 [    INFO] [151/370] sub-15/sub-15_ses-20250516T215108_icephys.nwb: 1 issue
+2026-12-13 04:52:44,144 [    INFO] [152/370] sub-15/sub-15_ses-20250516T214734_icephys.nwb: 1 issue
+2026-12-13 04:52:45,574 [    INFO] [153/370] sub-15/sub-15_ses-20250516T214914_icephys.nwb: 1 issue
+2026-12-13 04:52:47,020 [    INFO] [154/370] sub-15/sub-15_ses-20250516T214301_icephys.nwb: 1 issue
+2026-12-13 04:52:48,070 [    INFO] [155/370] sub-30/sub-30_ses-20250516T215145_icephys.nwb: 1 issue
+2026-12-13 04:52:48,416 [    INFO] [156/370] sub-30/sub-30_ses-20250516T214340_icephys.nwb: 1 issue
+2026-12-13 04:52:49,048 [    INFO] [157/370] sub-30/sub-30_ses-20250516T214955_icephys.nwb: 1 issue
+2026-12-13 04:52:51,262 [    INFO] [158/370] sub-30/sub-30_ses-20250516T214811_icephys.nwb: 1 issue
+2026-12-13 04:52:51,735 [    INFO] [159/370] sub-8/sub-8_ses-20250516T215051_icephys.nwb: 1 issue
+2026-12-13 04:52:51,964 [    INFO] [160/370] sub-8/sub-8_ses-20250516T214716_icephys.nwb: 1 issue
+2026-12-13 04:52:53,750 [    INFO] [161/370] sub-8/sub-8_ses-20250516T214854_icephys.nwb: 1 issue
+2026-12-13 04:52:55,214 [    INFO] [162/370] sub-8/sub-8_ses-20250516T214245_icephys.nwb: 1 issue
+2026-12-13 04:52:55,579 [    INFO] [163/370] sub-31/sub-31_ses-20250516T215239_icephys.nwb: 1 issue
+2026-12-13 04:52:55,859 [    INFO] [164/370] sub-26/sub-26_ses-20250516T214801_icephys.nwb: 1 issue
+2026-12-13 04:52:56,509 [    INFO] [165/370] sub-26/sub-26_ses-20250516T214330_icephys.nwb: 1 issue
+2026-12-13 04:52:57,272 [    INFO] [166/370] sub-26/sub-26_ses-20250516T214943_icephys.nwb: 1 issue
+2026-12-13 04:52:59,211 [    INFO] [167/370] sub-26/sub-26_ses-20250516T215135_icephys.nwb: 1 issue
+2026-12-13 04:52:59,981 [    INFO] [168/370] sub-31/sub-31_ses-20250516T214342_icephys.nwb: 1 issue
+2026-12-13 04:53:01,541 [    INFO] [169/370] sub-31/sub-31_ses-20250516T215147_icephys.nwb: 1 issue
+2026-12-13 04:53:03,121 [    INFO] [170/370] sub-31/sub-31_ses-20250516T214957_icephys.nwb: 1 issue
+2026-12-13 04:53:03,765 [    INFO] [171/370] sub-31/sub-31_ses-20250516T214813_icephys.nwb: 1 issue
+2026-12-13 04:53:03,915 [    INFO] [172/370] sub-61/sub-61_ses-20250516T215302_icephys.nwb: 1 issue
+2026-12-13 04:53:03,928 [    INFO] [173/370] sub-14/sub-14_ses-20250516T214912_icephys.nwb: 1 issue
+2026-12-13 04:53:04,809 [    INFO] [174/370] sub-14/sub-14_ses-20250516T215105_icephys.nwb: 1 issue
+2026-12-13 04:53:05,278 [    INFO] [175/370] sub-14/sub-14_ses-20250516T214259_icephys.nwb: 1 issue
+2026-12-13 04:53:05,489 [    INFO] [176/370] sub-73/sub-73_ses-20250516T215310_icephys.nwb: 1 issue
+2026-12-13 04:53:07,629 [    INFO] [177/370] sub-14/sub-14_ses-20250516T214731_icephys.nwb: 1 issue
+2026-12-13 04:53:11,025 [    INFO] [178/370] sub-22/sub-22_ses-20250516T215125_icephys.nwb: 1 issue
+2026-12-13 04:53:11,611 [    INFO] [179/370] sub-22/sub-22_ses-20250516T214751_icephys.nwb: 1 issue
+2026-12-13 04:53:12,075 [    INFO] [180/370] sub-22/sub-22_ses-20250516T214321_icephys.nwb: 1 issue
+2026-12-13 04:53:12,477 [    INFO] [181/370] sub-22/sub-22_ses-20250516T214933_icephys.nwb: 1 issue
+2026-12-13 04:53:12,898 [    INFO] [182/370] sub-29/sub-29_ses-20250516T215142_icephys.nwb: 1 issue
+2026-12-13 04:53:12,931 [    INFO] [183/370] sub-29/sub-29_ses-20250516T214337_icephys.nwb: 1 issue
+2026-12-13 04:53:15,451 [    INFO] [184/370] sub-29/sub-29_ses-20250516T214808_icephys.nwb: 1 issue
+2026-12-13 04:53:15,594 [    INFO] [185/370] sub-29/sub-29_ses-20250516T214952_icephys.nwb: 1 issue
+2026-12-13 04:53:16,237 [    INFO] [186/370] sub-21/sub-21_ses-20250516T215230_icephys.nwb: 1 issue
+2026-12-13 04:53:19,075 [    INFO] [187/370] sub-88/sub-88_ses-20250516T215321_icephys.nwb: 1 issue
+2026-12-13 04:53:19,167 [    INFO] [188/370] sub-42/sub-42_ses-20250516T215028_icephys.nwb: 1 issue
+2026-12-13 04:53:19,228 [    INFO] [189/370] sub-101/sub-101_ses-20250516T215332_icephys.nwb: 1 issue
+2026-12-13 04:53:19,810 [    INFO] [190/370] sub-21/sub-21_ses-20250516T214749_icephys.nwb: 1 issue
+2026-12-13 04:53:19,998 [    INFO] [191/370] sub-21/sub-21_ses-20250516T215122_icephys.nwb: 1 issue
+2026-12-13 04:53:20,419 [    INFO] [192/370] sub-21/sub-21_ses-20250516T214318_icephys.nwb: 1 issue
+2026-12-13 04:53:20,654 [    INFO] [193/370] sub-21/sub-21_ses-20250516T214930_icephys.nwb: 1 issue
+2026-12-13 04:53:21,076 [    INFO] [194/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/dataset_description.json: 19 issues
+2026-12-13 04:53:21,167 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:21,167 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:53:21,203 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:21,204 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:53:21,561 [    INFO] [195/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/VFA.json: 2 issues
+2026-12-13 04:53:21,629 [    INFO] [196/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/dataset_description.json: 23 issues
+2026-12-13 04:53:21,699 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:21,718 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:22,196 [    INFO] [197/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.tsv: 1 issue
+2026-12-13 04:53:22,257 [    INFO] [198/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.json: 1 issue
+2026-12-13 04:53:24,549 [    INFO] [199/370] sub-9/sub-9_ses-20250516T214857_icephys.nwb: 1 issue
+2026-12-13 04:53:24,616 [    INFO] [200/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/dataset_description.json: 115 issues
+2026-12-13 04:53:27,042 [    INFO] [201/370] sub-9/sub-9_ses-20250516T214718_icephys.nwb: 1 issue
+2026-12-13 04:53:27,101 [    INFO] [202/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/README: 1 issue
+2026-12-13 04:53:27,426 [    INFO] [203/370] sub-9/sub-9_ses-20250516T214247_icephys.nwb: 1 issue
+2026-12-13 04:53:27,491 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:27,493 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:27,832 [    INFO] [204/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.tsv: 1 issue
+2026-12-13 04:53:28,077 [    INFO] [205/370] sub-9/sub-9_ses-20250516T215053_icephys.nwb: 1 issue
+2026-12-13 04:53:28,139 [    INFO] [206/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.tsv: OK
+2026-12-13 04:53:28,204 [    INFO] [207/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.json: 1 issue
+2026-12-13 04:53:28,268 [    INFO] [208/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.json: 1 issue
+2026-12-13 04:53:28,333 [    INFO] [209/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/dataset_description.json: 51 issues
+2026-12-13 04:53:28,398 [    INFO] [210/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/README: OK
+2026-12-13 04:53:28,773 [    INFO] [211/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/dataset_description.json: 15 issues
+2026-12-13 04:53:28,835 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:28,836 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:29,173 [    INFO] [212/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.tsv: 1 issue
+2026-12-13 04:53:29,234 [    INFO] [213/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.json: 1 issue
+2026-12-13 04:53:29,299 [    INFO] [214/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/dataset_description.json: 113 issues
+2026-12-13 04:53:29,363 [    INFO] [215/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/README: OK
+2026-12-13 04:53:29,430 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:29,436 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:29,791 [    INFO] [216/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.tsv: 1 issue
+2026-12-13 04:53:29,855 [    INFO] [217/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.tsv: OK
+2026-12-13 04:53:29,920 [    INFO] [218/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.json: 1 issue
+2026-12-13 04:53:29,985 [    INFO] [219/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.json: 1 issue
+2026-12-13 04:53:30,047 [    INFO] [220/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/dataset_description.json: 147 issues
+2026-12-13 04:53:30,110 [    INFO] [221/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/README: OK
+2026-12-13 04:53:30,511 [    INFO] [222/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/dataset_description.json: 104 issues
+2026-12-13 04:53:30,570 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:30,572 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:30,574 [    INFO] [223/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/README: OK
+2026-12-13 04:53:30,640 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:30,643 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:30,986 [    INFO] [224/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.tsv: 1 issue
+2026-12-13 04:53:31,049 [    INFO] [225/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/acq-epi_T1w.json: 2 issues
+2026-12-13 04:53:31,113 [    INFO] [226/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.json: 1 issue
+2026-12-13 04:53:31,176 [    INFO] [227/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/dataset_description.json: 34 issues
+2026-12-13 04:53:31,241 [    INFO] [228/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/README: OK
+2026-12-13 04:53:31,305 [    INFO] [229/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/CHANGES: OK
+2026-12-13 04:53:31,370 [    INFO] [230/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/sub-cbm010_scans.tsv: 1 issue
+2026-12-13 04:53:31,437 [    INFO] [231/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/sub-cbm005_scans.tsv: 1 issue
+2026-12-13 04:53:31,502 [    INFO] [232/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/sub-cbm008_scans.tsv: 1 issue
+2026-12-13 04:53:31,566 [    INFO] [233/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/sub-cbm002_scans.tsv: 1 issue
+2026-12-13 04:53:31,632 [    INFO] [234/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/sub-cbm017_scans.tsv: 1 issue
+2026-12-13 04:53:31,698 [    INFO] [235/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/sub-cbm014_scans.tsv: 1 issue
+2026-12-13 04:53:31,764 [    INFO] [236/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/sub-cbm004_scans.tsv: 1 issue
+2026-12-13 04:53:31,831 [    INFO] [237/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/sub-cbm003_scans.tsv: 1 issue
+2026-12-13 04:53:31,896 [    INFO] [238/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/sub-cbm012_scans.tsv: 1 issue
+2026-12-13 04:53:31,961 [    INFO] [239/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/sub-cbm007_scans.tsv: 1 issue
+2026-12-13 04:53:32,027 [    INFO] [240/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/sub-cbm018_scans.tsv: 1 issue
+2026-12-13 04:53:32,093 [    INFO] [241/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/sub-cbm011_scans.tsv: 1 issue
+2026-12-13 04:53:32,160 [    INFO] [242/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/sub-cbm009_scans.tsv: 1 issue
+2026-12-13 04:53:32,225 [    INFO] [243/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/sub-cbm016_scans.tsv: 1 issue
+2026-12-13 04:53:32,290 [    INFO] [244/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/sub-cbm006_scans.tsv: 1 issue
+2026-12-13 04:53:32,357 [    INFO] [245/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/sub-cbm019_scans.tsv: 1 issue
+2026-12-13 04:53:32,425 [    INFO] [246/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/sub-cbm013_scans.tsv: 1 issue
+2026-12-13 04:53:32,491 [    INFO] [247/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/sub-cbm020_scans.tsv: 1 issue
+2026-12-13 04:53:32,554 [    INFO] [248/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/sub-cbm001_scans.tsv: 1 issue
+2026-12-13 04:53:32,622 [    INFO] [249/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/sub-cbm015_scans.tsv: 1 issue
+2026-12-13 04:53:32,684 [    INFO] [250/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.json: 1 issue
+2026-12-13 04:53:32,748 [    INFO] [251/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.tsv: OK
+2026-12-13 04:53:32,813 [    INFO] [252/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/sub-01_scans.tsv: 1 issue
+2026-12-13 04:53:32,880 [    INFO] [253/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg: OK
+2026-12-13 04:53:32,949 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:32,951 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:32,952 [    INFO] [254/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T2w.json: 2 issues
+2026-12-13 04:53:33,017 [    INFO] [255/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T1w.json: 2 issues
+2026-12-13 04:53:33,086 [    INFO] [256/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/fmap/sub-100307_acq-forT1w_phasediff.json: 2 issues
+2026-12-13 04:53:33,152 [    INFO] [257/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/dataset_description.json: OK
+2026-12-13 04:53:33,219 [    INFO] [258/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-2_VFA.json: 2 issues
+2026-12-13 04:53:33,281 [    INFO] [259/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-1_VFA.json: 2 issues
+2026-12-13 04:53:33,346 [    INFO] [260/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr1_TB1AFI.json: 2 issues
+2026-12-13 04:53:33,410 [    INFO] [261/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr2_TB1AFI.json: 2 issues
+2026-12-13 04:53:33,476 [    INFO] [262/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_channels.tsv: OK
+2026-12-13 04:53:33,542 [    INFO] [263/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:33,606 [    INFO] [264/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:33,672 [    INFO] [265/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_channels.tsv: OK
+2026-12-13 04:53:33,733 [    INFO] [266/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:33,797 [    INFO] [267/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:33,865 [    INFO] [268/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:33,929 [    INFO] [269/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_channels.tsv: OK
+2026-12-13 04:53:33,994 [    INFO] [270/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,059 [    INFO] [271/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_channels.tsv: OK
+2026-12-13 04:53:34,125 [    INFO] [272/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,192 [    INFO] [273/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:34,261 [    INFO] [274/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_channels.tsv: OK
+2026-12-13 04:53:34,324 [    INFO] [275/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,389 [    INFO] [276/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:34,460 [    INFO] [277/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_channels.tsv: OK
+2026-12-13 04:53:34,526 [    INFO] [278/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,589 [    INFO] [279/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:34,654 [    INFO] [280/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,718 [    INFO] [281/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_channels.tsv: OK
+2026-12-13 04:53:34,781 [    INFO] [282/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:34,847 [    INFO] [283/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:34,911 [    INFO] [284/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:34,974 [    INFO] [285/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,041 [    INFO] [286/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:35,109 [    INFO] [287/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:35,176 [    INFO] [288/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,242 [    INFO] [289/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:35,306 [    INFO] [290/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,371 [    INFO] [291/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:35,439 [    INFO] [292/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:35,506 [    INFO] [293/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:35,574 [    INFO] [294/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,641 [    INFO] [295/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:35,704 [    INFO] [296/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,768 [    INFO] [297/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:35,836 [    INFO] [298/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:35,899 [    INFO] [299/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_channels.tsv: OK
+2026-12-13 04:53:35,962 [    INFO] [300/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,025 [    INFO] [301/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_channels.tsv: OK
+2026-12-13 04:53:36,090 [    INFO] [302/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:36,154 [    INFO] [303/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,220 [    INFO] [304/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,283 [    INFO] [305/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:36,346 [    INFO] [306/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_channels.tsv: OK
+2026-12-13 04:53:36,412 [    INFO] [307/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:36,474 [    INFO] [308/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,537 [    INFO] [309/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_channels.tsv: OK
+2026-12-13 04:53:36,603 [    INFO] [310/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:36,667 [    INFO] [311/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_channels.tsv: OK
+2026-12-13 04:53:36,730 [    INFO] [312/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,797 [    INFO] [313/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:36,862 [    INFO] [314/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_channels.tsv: OK
+2026-12-13 04:53:36,926 [    INFO] [315/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:36,994 [    INFO] [316/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_channels.tsv: OK
+2026-12-13 04:53:37,059 [    INFO] [317/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:37,123 [    INFO] [318/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:37,189 [    INFO] [319/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_events.tsv: 2 issues
+2026-12-13 04:53:37,254 [    INFO] [320/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_eeg.json: 2 issues
+2026-12-13 04:53:37,317 [    INFO] [321/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_channels.tsv: OK
+2026-12-13 04:53:37,384 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:53:37,385 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:53:37,386 [    INFO] [322/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/sub-01/fmap/sub-01_acq-anat_TB1TFL.json: 2 issues
+2026-12-13 04:53:37,453 [    INFO] [323/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-03_SPIM.json: 2 issues
+2026-12-13 04:53:37,515 [    INFO] [324/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:37,582 [    INFO] [325/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:37,645 [    INFO] [326/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.json: 1 issue
+2026-12-13 04:53:37,710 [    INFO] [327/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.json: 1 issue
+2026-12-13 04:53:37,775 [    INFO] [328/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.json: 1 issue
+2026-12-13 04:53:37,837 [    INFO] [329/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.json: 1 issue
+2026-12-13 04:53:37,904 [    INFO] [330/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.json: 1 issue
+2026-12-13 04:53:37,967 [    INFO] [331/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:38,033 [    INFO] [332/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.png: OK
+2026-12-13 04:53:38,100 [    INFO] [333/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.png: OK
+2026-12-13 04:53:38,165 [    INFO] [334/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-01_SPIM.json: 2 issues
+2026-12-13 04:53:38,230 [    INFO] [335/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:38,294 [    INFO] [336/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.json: 1 issue
+2026-12-13 04:53:38,354 [    INFO] [337/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.json: 1 issue
+2026-12-13 04:53:38,416 [    INFO] [338/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.json: 1 issue
+2026-12-13 04:53:38,479 [    INFO] [339/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:38,542 [    INFO] [340/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.ome.tif: 20 issues
+2026-12-13 04:53:38,609 [    INFO] [341/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.nii.gz: 27 issues
+2026-12-13 04:53:38,673 [    INFO] [342/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.json: 1 issue
+2026-12-13 04:53:38,738 [    INFO] [343/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.nii.gz: 39 issues
+2026-12-13 04:53:38,802 [    INFO] [344/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_aslcontext.tsv: OK
+2026-12-13 04:53:38,869 [    INFO] [345/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg: OK
+2026-12-13 04:53:38,936 [    INFO] [346/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.json: 1 issue
+2026-12-13 04:53:39,002 [    INFO] [347/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.nii.gz: 23 issues
+2026-12-13 04:53:39,064 [    INFO] [348/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.json: 1 issue
+2026-12-13 04:53:39,128 [    INFO] [349/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/sub-emptyroom_ses-19210819_scans.tsv: 1 issue
+2026-12-13 04:53:39,195 [    INFO] [350/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_meg.json: 2 issues
+2026-12-13 04:53:39,258 [    INFO] [351/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_events.tsv: 2 issues
+2026-12-13 04:53:39,322 [    INFO] [352/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_acq-calibration_meg.dat: OK
+2026-12-13 04:53:39,386 [    INFO] [353/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_coordsystem.json: 3 issues
+2026-12-13 04:53:39,452 [    INFO] [354/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_channels.tsv: OK
+2026-12-13 04:53:39,518 [    INFO] [355/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_T1w.json: 2 issues
+2026-12-13 04:53:39,583 [    INFO] [356/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_THISSUFFIXISNOTVALID.json: 3 issues
+2026-12-13 04:53:39,645 [    INFO] [357/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_FLASH.json: 2 issues
+2026-12-13 04:53:39,711 [    INFO] [358/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.png: 16 issues
+2026-12-13 04:53:39,774 [    INFO] [359/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.json: 1 issue
+2026-12-13 04:53:39,839 [    INFO] [360/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SPIM.json: 2 issues
+2026-12-13 04:53:39,902 [    INFO] [361/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-02/micr/sub-01_ses-02_sample-A_SEM.png: 16 issues
+2026-12-13 04:53:39,968 [    INFO] [362/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.json: 1 issue
+2026-12-13 04:53:40,032 [    INFO] [363/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.json: 1 issue
+2026-12-13 04:53:40,095 [    INFO] [364/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.nii.gz: 64 issues
+2026-12-13 04:53:40,161 [    INFO] [365/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.tsv: 10 issues
+2026-12-13 04:53:40,227 [    INFO] [366/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/anat/sub-01_ses-01_T1w.nii: 23 issues
+2026-12-13 04:53:40,297 [    INFO] [367/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_channels.tsv: OK
+2026-12-13 04:53:40,363 [    INFO] [368/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_meg.json: 2 issues
+2026-12-13 04:53:40,429 [    INFO] [369/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/anat/sub-01_M0map.json: OK
+2026-12-13 04:53:40,493 [    INFO] [370/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/fmap/sub-01_TB1map.json: OK
+2026-12-13 04:53:41,899 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1193
+By severity:
+  ERROR: 224
+  WARNING: 202
+  HINT: 397
+  INFO: 370
+By validator:
+  bids-validator-deno: 621
+  dandi: 370
+  nwbinspector: 202
+By standard:
+  BIDS: 621
+  DANDI-LAYOUT: 370
+  N/A: 202
+2026-12-13 04:53:41,900 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.50.14Z-3918.log
+2026-12-13 04:53:42,580 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.53.42Z-55111.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
