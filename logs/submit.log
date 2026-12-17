@@ -1,0 +1,892 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-17T13:55:23+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-17T13:55:23+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001452 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001452 --output ./derivatives bash './code/run.sh' '.' '001452' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001452/draft/dandiset.yaml?versionId=Nrc4_ldi7F1hl8vEOkDxm4vz3nEONJih'"...
+2026-12-17T13:55:23+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001452 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/anat/sub-Sub1_T1w.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_asl.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_m0scan.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_m0scan.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/anat/sub-Sub1_T1w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_aslcontext.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_asl.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_recording-autosampler_blood.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_pet.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/anat/sub-01_ses-01_T1w.nii (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_pet.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_recording-autosampler_blood.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_aslcontext.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_pet001/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/acq-epi_T1w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/CHANGES (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_FLASH.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_THISSUFFIXISNOTVALID.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_T1w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_acq-calibration_meg.dat (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_coordsystem.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_meg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/sub-01_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_meg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/sub-emptyroom_ses-19210819_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/sub-cbm001_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/sub-cbm002_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/sub-cbm003_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/sub-cbm004_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/sub-cbm005_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/sub-cbm006_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/sub-cbm007_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/sub-cbm008_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/sub-cbm009_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/sub-cbm010_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/sub-cbm011_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/sub-cbm012_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/sub-cbm013_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/sub-cbm014_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/sub-cbm015_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/sub-cbm016_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/sub-cbm017_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/sub-cbm018_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/sub-cbm019_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_channels.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/sub-cbm020_scans.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_eeg.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_events.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T1w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T2w.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/fmap/sub-100307_acq-forT1w_phasediff.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-02/micr/sub-01_ses-02_sample-A_SEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-01_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-03_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/anat/sub-01_ses-01_T1w.nii (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/sub-01/fmap/sub-01_acq-anat_TB1TFL.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/anat/sub-01_M0map.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/fmap/sub-01_TB1map.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr1_TB1AFI.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr2_TB1AFI.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-1/sub-1_ses-20250516T215217_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-1/sub-1_ses-20250516T214658_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-1/sub-1_ses-20250516T214227_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-1/sub-1_ses-20250516T214836_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-1/sub-1_ses-20250516T215034_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-10/sub-10_ses-20250516T214249_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-101/sub-101_ses-20250516T215332_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-10/sub-10_ses-20250516T214859_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-10/sub-10_ses-20250516T214720_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-102/sub-102_ses-20250516T215334_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-10/sub-10_ses-20250516T215056_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-11/sub-11_ses-20250516T214252_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-11/sub-11_ses-20250516T215222_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-11/sub-11_ses-20250516T214724_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-11/sub-11_ses-20250516T214903_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-11/sub-11_ses-20250516T215058_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-12/sub-12_ses-20250516T215223_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-12/sub-12_ses-20250516T214254_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-12/sub-12_ses-20250516T214905_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-12/sub-12_ses-20250516T215101_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-12/sub-12_ses-20250516T214727_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-13/sub-13_ses-20250516T214256_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-13/sub-13_ses-20250516T214729_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-14/sub-14_ses-20250516T214259_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-13/sub-13_ses-20250516T215103_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-13/sub-13_ses-20250516T214909_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-14/sub-14_ses-20250516T214731_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-14/sub-14_ses-20250516T214912_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-14/sub-14_ses-20250516T215105_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-15/sub-15_ses-20250516T214734_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-15/sub-15_ses-20250516T214301_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-15/sub-15_ses-20250516T214914_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-15/sub-15_ses-20250516T215108_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-16/sub-16_ses-20250516T214736_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-16/sub-16_ses-20250516T214304_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-16/sub-16_ses-20250516T214917_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-16/sub-16_ses-20250516T215110_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-17/sub-17_ses-20250516T214306_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-17/sub-17_ses-20250516T215225_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-17/sub-17_ses-20250516T214739_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-17/sub-17_ses-20250516T215113_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-17/sub-17_ses-20250516T214919_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-18/sub-18_ses-20250516T214308_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-18/sub-18_ses-20250516T214741_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-18/sub-18_ses-20250516T215227_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-18/sub-18_ses-20250516T214922_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-18/sub-18_ses-20250516T215115_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-19/sub-19_ses-20250516T214311_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-19/sub-19_ses-20250516T214744_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-19/sub-19_ses-20250516T214925_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-19/sub-19_ses-20250516T215117_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-2/sub-2_ses-20250516T214229_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-2/sub-2_ses-20250516T215219_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-2/sub-2_ses-20250516T214700_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-2/sub-2_ses-20250516T214839_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-2/sub-2_ses-20250516T215036_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-20/sub-20_ses-20250516T215229_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-20/sub-20_ses-20250516T214314_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-20/sub-20_ses-20250516T214746_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-20/sub-20_ses-20250516T215120_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-20/sub-20_ses-20250516T214928_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-21/sub-21_ses-20250516T214318_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-21/sub-21_ses-20250516T215230_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-21/sub-21_ses-20250516T214749_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-21/sub-21_ses-20250516T214930_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-21/sub-21_ses-20250516T215122_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-22/sub-22_ses-20250516T214321_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-22/sub-22_ses-20250516T214751_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-22/sub-22_ses-20250516T214933_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-22/sub-22_ses-20250516T215125_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-23/sub-23_ses-20250516T214323_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-23/sub-23_ses-20250516T214754_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-23/sub-23_ses-20250516T214935_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-23/sub-23_ses-20250516T215127_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-24/sub-24_ses-20250516T214325_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-24/sub-24_ses-20250516T214756_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-24/sub-24_ses-20250516T214938_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-24/sub-24_ses-20250516T215130_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-25/sub-25_ses-20250516T214328_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-25/sub-25_ses-20250516T214758_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-25/sub-25_ses-20250516T215232_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-25/sub-25_ses-20250516T214940_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-25/sub-25_ses-20250516T215132_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-26/sub-26_ses-20250516T214330_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-26/sub-26_ses-20250516T214801_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-26/sub-26_ses-20250516T214943_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-26/sub-26_ses-20250516T215135_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-27/sub-27_ses-20250516T214332_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-27/sub-27_ses-20250516T215235_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-27/sub-27_ses-20250516T214803_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-27/sub-27_ses-20250516T214946_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-27/sub-27_ses-20250516T215137_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-28/sub-28_ses-20250516T214806_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-28/sub-28_ses-20250516T214335_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-28/sub-28_ses-20250516T214949_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-28/sub-28_ses-20250516T215140_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-29/sub-29_ses-20250516T214337_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-29/sub-29_ses-20250516T214808_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-29/sub-29_ses-20250516T215142_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-29/sub-29_ses-20250516T214952_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-3/sub-3_ses-20250516T214232_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-3/sub-3_ses-20250516T214703_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-3/sub-3_ses-20250516T214841_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-3/sub-3_ses-20250516T215039_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-30/sub-30_ses-20250516T214340_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-30/sub-30_ses-20250516T214955_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-30/sub-30_ses-20250516T214811_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-30/sub-30_ses-20250516T215237_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-30/sub-30_ses-20250516T215145_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-31/sub-31_ses-20250516T214342_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-31/sub-31_ses-20250516T215239_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-31/sub-31_ses-20250516T214957_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-31/sub-31_ses-20250516T214813_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-31/sub-31_ses-20250516T215147_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-32/sub-32_ses-20250516T214815_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-32/sub-32_ses-20250516T214344_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-32/sub-32_ses-20250516T215000_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-32/sub-32_ses-20250516T215149_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-33/sub-33_ses-20250516T214347_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-33/sub-33_ses-20250516T214818_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-33/sub-33_ses-20250516T215003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-33/sub-33_ses-20250516T215152_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-34/sub-34_ses-20250516T214349_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-34/sub-34_ses-20250516T214821_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-34/sub-34_ses-20250516T215006_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-34/sub-34_ses-20250516T215154_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-35/sub-35_ses-20250516T214823_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-35/sub-35_ses-20250516T214352_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-35/sub-35_ses-20250516T215241_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-35/sub-35_ses-20250516T215008_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-35/sub-35_ses-20250516T215157_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-36/sub-36_ses-20250516T214354_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-36/sub-36_ses-20250516T214825_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-36/sub-36_ses-20250516T215012_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-36/sub-36_ses-20250516T215159_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-37/sub-37_ses-20250516T214828_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-37/sub-37_ses-20250516T215203_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-37/sub-37_ses-20250516T215016_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-38/sub-38_ses-20250516T215018_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-38/sub-38_ses-20250516T214830_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-38/sub-38_ses-20250516T215205_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-39/sub-39_ses-20250516T215243_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-39/sub-39_ses-20250516T215021_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-39/sub-39_ses-20250516T215208_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-4/sub-4_ses-20250516T214234_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-4/sub-4_ses-20250516T214706_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-40/sub-40_ses-20250516T215245_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-4/sub-4_ses-20250516T214844_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-4/sub-4_ses-20250516T215041_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-40/sub-40_ses-20250516T215023_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-41/sub-41_ses-20250516T215247_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-40/sub-40_ses-20250516T215212_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-43/sub-43_ses-20250516T215248_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-41/sub-41_ses-20250516T215025_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-47/sub-47_ses-20250516T215252_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-46/sub-46_ses-20250516T215250_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-42/sub-42_ses-20250516T215028_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-49/sub-49_ses-20250516T215254_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-50/sub-50_ses-20250516T215256_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-5/sub-5_ses-20250516T214236_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-5/sub-5_ses-20250516T214708_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-5/sub-5_ses-20250516T215044_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-5/sub-5_ses-20250516T214846_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-53/sub-53_ses-20250516T215258_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-57/sub-57_ses-20250516T215300_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-61/sub-61_ses-20250516T215302_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-6/sub-6_ses-20250516T214240_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-65/sub-65_ses-20250516T215304_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-6/sub-6_ses-20250516T214711_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-6/sub-6_ses-20250516T214849_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-6/sub-6_ses-20250516T215046_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-66/sub-66_ses-20250516T215306_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-67/sub-67_ses-20250516T215308_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-73/sub-73_ses-20250516T215310_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-7/sub-7_ses-20250516T214713_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-7/sub-7_ses-20250516T214852_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-7/sub-7_ses-20250516T214242_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-77/sub-77_ses-20250516T215312_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-7/sub-7_ses-20250516T215048_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-81/sub-81_ses-20250516T215314_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-8/sub-8_ses-20250516T214245_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-8/sub-8_ses-20250516T214716_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-8/sub-8_ses-20250516T214854_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-8/sub-8_ses-20250516T215051_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-83/sub-83_ses-20250516T215317_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-82/sub-82_ses-20250516T215316_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-89/sub-89_ses-20250516T215323_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-88/sub-88_ses-20250516T215321_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-87/sub-87_ses-20250516T215320_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-92/sub-92_ses-20250516T215325_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-9/sub-9_ses-20250516T214718_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-9/sub-9_ses-20250516T214857_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-9/sub-9_ses-20250516T214247_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-95/sub-95_ses-20250516T215327_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-96/sub-96_ses-20250516T215328_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-9/sub-9_ses-20250516T215053_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001452/sub-97/sub-97_ses-20250516T215330_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 388)
+Registered 388 of 388 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001452 (--missing-file-content=stream, -J 8) ===
+2026-12-17 13:55:32,639 [    INFO] Validating 370 files
+2026-12-17 13:55:46,458 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:46,609 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:47,077 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:47,105 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:47,610 [    INFO] [1/370] sub-57/sub-57_ses-20250516T215300_icephys.nwb: 1 issue
+2026-12-17 13:55:47,643 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:47,659 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:47,728 [    INFO] [2/370] sub-89/sub-89_ses-20250516T215323_icephys.nwb: 1 issue
+2026-12-17 13:55:47,975 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:48,352 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:49,106 [    INFO] [3/370] sub-33/sub-33_ses-20250516T215003_icephys.nwb: 1 issue
+2026-12-17 13:55:49,238 [    INFO] [4/370] sub-33/sub-33_ses-20250516T215152_icephys.nwb: 1 issue
+2026-12-17 13:55:49,769 [    INFO] [5/370] sub-33/sub-33_ses-20250516T214818_icephys.nwb: 1 issue
+2026-12-17 13:55:49,917 [    INFO] [6/370] sub-12/sub-12_ses-20250516T214905_icephys.nwb: 1 issue
+2026-12-17 13:55:49,945 [    INFO] [7/370] sub-33/sub-33_ses-20250516T214347_icephys.nwb: 1 issue
+2026-12-17 13:55:50,183 [    INFO] [8/370] sub-12/sub-12_ses-20250516T215223_icephys.nwb: 1 issue
+2026-12-17 13:55:50,288 [    INFO] [9/370] sub-12/sub-12_ses-20250516T214254_icephys.nwb: 1 issue
+2026-12-17 13:55:54,201 [    INFO] [10/370] sub-12/sub-12_ses-20250516T215101_icephys.nwb: 1 issue
+2026-12-17 13:55:54,529 [    INFO] [11/370] sub-12/sub-12_ses-20250516T214727_icephys.nwb: 1 issue
+2026-12-17 13:55:55,319 [    INFO] [12/370] sub-4/sub-4_ses-20250516T214844_icephys.nwb: 1 issue
+2026-12-17 13:55:55,883 [    INFO] [13/370] sub-4/sub-4_ses-20250516T215041_icephys.nwb: 1 issue
+2026-12-17 13:55:56,089 [    INFO] [14/370] sub-17/sub-17_ses-20250516T214919_icephys.nwb: 1 issue
+2026-12-17 13:55:56,165 [    INFO] [15/370] sub-4/sub-4_ses-20250516T214706_icephys.nwb: 1 issue
+2026-12-17 13:55:56,234 [    INFO] [16/370] sub-17/sub-17_ses-20250516T215113_icephys.nwb: 1 issue
+2026-12-17 13:55:56,315 [    INFO] [17/370] sub-4/sub-4_ses-20250516T214234_icephys.nwb: 1 issue
+2026-12-17 13:55:56,599 [    INFO] [18/370] sub-17/sub-17_ses-20250516T215225_icephys.nwb: 2 issues
+2026-12-17 13:55:59,840 [    INFO] [19/370] sub-17/sub-17_ses-20250516T214739_icephys.nwb: 1 issue
+2026-12-17 13:56:00,705 [    INFO] [20/370] sub-17/sub-17_ses-20250516T214306_icephys.nwb: 1 issue
+2026-12-17 13:56:01,128 [    INFO] [21/370] sub-5/sub-5_ses-20250516T214846_icephys.nwb: 1 issue
+2026-12-17 13:56:01,362 [    INFO] [22/370] sub-5/sub-5_ses-20250516T214236_icephys.nwb: 1 issue
+2026-12-17 13:56:02,092 [    INFO] [23/370] sub-5/sub-5_ses-20250516T214708_icephys.nwb: 1 issue
+2026-12-17 13:56:02,198 [    INFO] [24/370] sub-36/sub-36_ses-20250516T215159_icephys.nwb: 1 issue
+2026-12-17 13:56:02,268 [    INFO] [25/370] sub-5/sub-5_ses-20250516T215044_icephys.nwb: 1 issue
+2026-12-17 13:56:02,274 [    INFO] [26/370] sub-36/sub-36_ses-20250516T214825_icephys.nwb: 1 issue
+2026-12-17 13:56:03,863 [    INFO] [27/370] sub-81/sub-81_ses-20250516T215314_icephys.nwb: 1 issue
+2026-12-17 13:56:05,060 [    INFO] [28/370] sub-25/sub-25_ses-20250516T215232_icephys.nwb: 1 issue
+2026-12-17 13:56:05,494 [    INFO] [29/370] sub-36/sub-36_ses-20250516T215012_icephys.nwb: 1 issue
+2026-12-17 13:56:05,991 [    INFO] [30/370] sub-36/sub-36_ses-20250516T214354_icephys.nwb: 1 issue
+2026-12-17 13:56:06,540 [    INFO] [31/370] sub-25/sub-25_ses-20250516T215132_icephys.nwb: 1 issue
+2026-12-17 13:56:07,877 [    INFO] [32/370] sub-25/sub-25_ses-20250516T214328_icephys.nwb: 1 issue
+2026-12-17 13:56:07,959 [    INFO] [33/370] sub-25/sub-25_ses-20250516T214758_icephys.nwb: 1 issue
+2026-12-17 13:56:08,141 [    INFO] [34/370] sub-25/sub-25_ses-20250516T214940_icephys.nwb: 1 issue
+2026-12-17 13:56:09,010 [    INFO] [35/370] sub-19/sub-19_ses-20250516T214744_icephys.nwb: 1 issue
+2026-12-17 13:56:11,239 [    INFO] [36/370] sub-19/sub-19_ses-20250516T214925_icephys.nwb: 1 issue
+2026-12-17 13:56:11,918 [    INFO] [37/370] sub-19/sub-19_ses-20250516T215117_icephys.nwb: 1 issue
+2026-12-17 13:56:12,001 [    INFO] [38/370] sub-19/sub-19_ses-20250516T214311_icephys.nwb: 1 issue
+2026-12-17 13:56:12,230 [    INFO] [39/370] sub-2/sub-2_ses-20250516T215219_icephys.nwb: 1 issue
+2026-12-17 13:56:12,254 [    INFO] [40/370] sub-32/sub-32_ses-20250516T215149_icephys.nwb: 1 issue
+2026-12-17 13:56:13,787 [    INFO] [41/370] sub-32/sub-32_ses-20250516T214815_icephys.nwb: 1 issue
+2026-12-17 13:56:14,003 [    INFO] [42/370] sub-32/sub-32_ses-20250516T214344_icephys.nwb: 1 issue
+2026-12-17 13:56:14,414 [    INFO] [43/370] sub-32/sub-32_ses-20250516T215000_icephys.nwb: 1 issue
+2026-12-17 13:56:16,613 [    INFO] [44/370] sub-2/sub-2_ses-20250516T214229_icephys.nwb: 1 issue
+2026-12-17 13:56:17,540 [    INFO] [45/370] sub-2/sub-2_ses-20250516T214839_icephys.nwb: 1 issue
+2026-12-17 13:56:17,603 [    INFO] [46/370] sub-2/sub-2_ses-20250516T214700_icephys.nwb: 1 issue
+2026-12-17 13:56:18,035 [    INFO] [47/370] sub-2/sub-2_ses-20250516T215036_icephys.nwb: 1 issue
+2026-12-17 13:56:18,175 [    INFO] [48/370] sub-16/sub-16_ses-20250516T214736_icephys.nwb: 1 issue
+2026-12-17 13:56:19,262 [    INFO] [49/370] sub-16/sub-16_ses-20250516T214917_icephys.nwb: 1 issue
+2026-12-17 13:56:19,599 [    INFO] [50/370] sub-65/sub-65_ses-20250516T215304_icephys.nwb: 1 issue
+2026-12-17 13:56:19,673 [    INFO] [51/370] sub-16/sub-16_ses-20250516T215110_icephys.nwb: 1 issue
+2026-12-17 13:56:20,352 [    INFO] [52/370] sub-16/sub-16_ses-20250516T214304_icephys.nwb: 1 issue
+2026-12-17 13:56:20,555 [    INFO] [53/370] sub-87/sub-87_ses-20250516T215320_icephys.nwb: 1 issue
+2026-12-17 13:56:23,193 [    INFO] [54/370] sub-7/sub-7_ses-20250516T214242_icephys.nwb: 1 issue
+2026-12-17 13:56:23,556 [    INFO] [55/370] sub-7/sub-7_ses-20250516T215048_icephys.nwb: 1 issue
+2026-12-17 13:56:23,782 [    INFO] [56/370] sub-7/sub-7_ses-20250516T214713_icephys.nwb: 1 issue
+2026-12-17 13:56:24,532 [    INFO] [57/370] sub-7/sub-7_ses-20250516T214852_icephys.nwb: 1 issue
+2026-12-17 13:56:24,926 [    INFO] [58/370] sub-23/sub-23_ses-20250516T215127_icephys.nwb: 1 issue
+2026-12-17 13:56:25,190 [    INFO] [59/370] sub-23/sub-23_ses-20250516T214323_icephys.nwb: 1 issue
+2026-12-17 13:56:26,114 [    INFO] [60/370] sub-23/sub-23_ses-20250516T214754_icephys.nwb: 1 issue
+2026-12-17 13:56:26,476 [    INFO] [61/370] sub-23/sub-23_ses-20250516T214935_icephys.nwb: 1 issue
+2026-12-17 13:56:27,492 [    INFO] [62/370] sub-43/sub-43_ses-20250516T215248_icephys.nwb: 2 issues
+2026-12-17 13:56:28,318 [    INFO] [63/370] sub-82/sub-82_ses-20250516T215316_icephys.nwb: 1 issue
+2026-12-17 13:56:29,498 [    INFO] [64/370] sub-41/sub-41_ses-20250516T215247_icephys.nwb: 2 issues
+2026-12-17 13:56:29,543 [    INFO] [65/370] sub-34/sub-34_ses-20250516T214821_icephys.nwb: 1 issue
+2026-12-17 13:56:29,783 [    INFO] [66/370] sub-34/sub-34_ses-20250516T214349_icephys.nwb: 1 issue
+2026-12-17 13:56:29,942 [    INFO] [67/370] sub-34/sub-34_ses-20250516T215006_icephys.nwb: 1 issue
+2026-12-17 13:56:30,064 [    INFO] [68/370] sub-34/sub-34_ses-20250516T215154_icephys.nwb: 1 issue
+2026-12-17 13:56:30,141 [    INFO] [69/370] sub-83/sub-83_ses-20250516T215317_icephys.nwb: 1 issue
+2026-12-17 13:56:32,014 [    INFO] [70/370] sub-41/sub-41_ses-20250516T215025_icephys.nwb: 1 issue
+2026-12-17 13:56:32,401 [    INFO] [71/370] sub-66/sub-66_ses-20250516T215306_icephys.nwb: 1 issue
+2026-12-17 13:56:32,602 [    INFO] [72/370] sub-95/sub-95_ses-20250516T215327_icephys.nwb: 1 issue
+2026-12-17 13:56:32,884 [    INFO] [73/370] sub-67/sub-67_ses-20250516T215308_icephys.nwb: 1 issue
+2026-12-17 13:56:35,535 [    INFO] [74/370] sub-39/sub-39_ses-20250516T215243_icephys.nwb: 1 issue
+2026-12-17 13:56:35,628 [    INFO] [75/370] sub-13/sub-13_ses-20250516T214256_icephys.nwb: 1 issue
+2026-12-17 13:56:36,006 [    INFO] [76/370] sub-13/sub-13_ses-20250516T215103_icephys.nwb: 1 issue
+2026-12-17 13:56:36,129 [    INFO] [77/370] sub-13/sub-13_ses-20250516T214909_icephys.nwb: 1 issue
+2026-12-17 13:56:37,560 [    INFO] [78/370] sub-13/sub-13_ses-20250516T214729_icephys.nwb: 1 issue
+2026-12-17 13:56:37,858 [    INFO] [79/370] sub-39/sub-39_ses-20250516T215021_icephys.nwb: 1 issue
+2026-12-17 13:56:38,088 [    INFO] [80/370] sub-39/sub-39_ses-20250516T215208_icephys.nwb: 1 issue
+2026-12-17 13:56:38,526 [    INFO] [81/370] sub-11/sub-11_ses-20250516T215058_icephys.nwb: 1 issue
+2026-12-17 13:56:38,601 [    INFO] [82/370] sub-11/sub-11_ses-20250516T215222_icephys.nwb: 1 issue
+2026-12-17 13:56:40,843 [    INFO] [83/370] sub-40/sub-40_ses-20250516T215245_icephys.nwb: 1 issue
+2026-12-17 13:56:41,675 [    INFO] [84/370] sub-11/sub-11_ses-20250516T214252_icephys.nwb: 1 issue
+2026-12-17 13:56:41,710 [    INFO] [85/370] sub-11/sub-11_ses-20250516T214903_icephys.nwb: 1 issue
+2026-12-17 13:56:41,833 [    INFO] [86/370] sub-11/sub-11_ses-20250516T214724_icephys.nwb: 1 issue
+2026-12-17 13:56:42,836 [    INFO] [87/370] sub-3/sub-3_ses-20250516T214703_icephys.nwb: 1 issue
+2026-12-17 13:56:43,352 [    INFO] [88/370] sub-3/sub-3_ses-20250516T214841_icephys.nwb: 1 issue
+2026-12-17 13:56:43,884 [    INFO] [89/370] sub-3/sub-3_ses-20250516T214232_icephys.nwb: 1 issue
+2026-12-17 13:56:44,358 [    INFO] [90/370] sub-3/sub-3_ses-20250516T215039_icephys.nwb: 1 issue
+2026-12-17 13:56:45,009 [    INFO] [91/370] sub-96/sub-96_ses-20250516T215328_icephys.nwb: 1 issue
+2026-12-17 13:56:46,342 [    INFO] [92/370] sub-40/sub-40_ses-20250516T215212_icephys.nwb: 1 issue
+2026-12-17 13:56:46,992 [    INFO] [93/370] sub-40/sub-40_ses-20250516T215023_icephys.nwb: 1 issue
+2026-12-17 13:56:47,207 [    INFO] [94/370] sub-27/sub-27_ses-20250516T215235_icephys.nwb: 1 issue
+2026-12-17 13:56:47,665 [    INFO] [95/370] sub-27/sub-27_ses-20250516T214332_icephys.nwb: 1 issue
+2026-12-17 13:56:48,151 [    INFO] [96/370] sub-27/sub-27_ses-20250516T215137_icephys.nwb: 1 issue
+2026-12-17 13:56:48,943 [    INFO] [97/370] sub-27/sub-27_ses-20250516T214803_icephys.nwb: 1 issue
+2026-12-17 13:56:49,318 [    INFO] [98/370] sub-27/sub-27_ses-20250516T214946_icephys.nwb: 1 issue
+2026-12-17 13:56:50,410 [    INFO] [99/370] sub-1/sub-1_ses-20250516T214836_icephys.nwb: 1 issue
+2026-12-17 13:56:50,516 [    INFO] [100/370] sub-1/sub-1_ses-20250516T215217_icephys.nwb: 1 issue
+2026-12-17 13:56:51,055 [    INFO] [101/370] sub-50/sub-50_ses-20250516T215256_icephys.nwb: 1 issue
+2026-12-17 13:56:51,731 [    INFO] [102/370] sub-1/sub-1_ses-20250516T215034_icephys.nwb: 1 issue
+2026-12-17 13:56:51,904 [    INFO] [103/370] sub-49/sub-49_ses-20250516T215254_icephys.nwb: 1 issue
+2026-12-17 13:56:52,158 [    INFO] [104/370] sub-77/sub-77_ses-20250516T215312_icephys.nwb: 1 issue
+2026-12-17 13:56:52,583 [    INFO] [105/370] sub-1/sub-1_ses-20250516T214227_icephys.nwb: 1 issue
+2026-12-17 13:56:53,031 [    INFO] [106/370] sub-1/sub-1_ses-20250516T214658_icephys.nwb: 1 issue
+2026-12-17 13:56:55,719 [    INFO] [107/370] sub-10/sub-10_ses-20250516T214249_icephys.nwb: 1 issue
+2026-12-17 13:56:56,237 [    INFO] [108/370] sub-10/sub-10_ses-20250516T214859_icephys.nwb: 1 issue
+2026-12-17 13:56:57,002 [    INFO] [109/370] sub-10/sub-10_ses-20250516T214720_icephys.nwb: 1 issue
+2026-12-17 13:56:57,967 [    INFO] [110/370] sub-10/sub-10_ses-20250516T215056_icephys.nwb: 1 issue
+2026-12-17 13:56:58,059 [    INFO] [111/370] sub-6/sub-6_ses-20250516T214711_icephys.nwb: 1 issue
+2026-12-17 13:56:58,626 [    INFO] [112/370] sub-6/sub-6_ses-20250516T214240_icephys.nwb: 1 issue
+2026-12-17 13:56:58,857 [    INFO] [113/370] sub-6/sub-6_ses-20250516T214849_icephys.nwb: 1 issue
+2026-12-17 13:56:59,356 [    INFO] [114/370] sub-6/sub-6_ses-20250516T215046_icephys.nwb: 1 issue
+2026-12-17 13:57:01,145 [    INFO] [115/370] sub-18/sub-18_ses-20250516T215227_icephys.nwb: 1 issue
+2026-12-17 13:57:01,583 [    INFO] [116/370] sub-47/sub-47_ses-20250516T215252_icephys.nwb: 1 issue
+2026-12-17 13:57:01,679 [    INFO] [117/370] sub-18/sub-18_ses-20250516T214308_icephys.nwb: 1 issue
+2026-12-17 13:57:01,715 [    INFO] [118/370] sub-53/sub-53_ses-20250516T215258_icephys.nwb: 1 issue
+2026-12-17 13:57:02,109 [    INFO] [119/370] sub-18/sub-18_ses-20250516T214922_icephys.nwb: 1 issue
+2026-12-17 13:57:02,122 [    INFO] [120/370] sub-18/sub-18_ses-20250516T215115_icephys.nwb: 1 issue
+2026-12-17 13:57:02,184 [    INFO] [121/370] sub-46/sub-46_ses-20250516T215250_icephys.nwb: 2 issues
+2026-12-17 13:57:03,471 [    INFO] [122/370] sub-18/sub-18_ses-20250516T214741_icephys.nwb: 1 issue
+2026-12-17 13:57:03,791 [    INFO] [123/370] sub-102/sub-102_ses-20250516T215334_icephys.nwb: 1 issue
+2026-12-17 13:57:05,668 [    INFO] [124/370] sub-20/sub-20_ses-20250516T215229_icephys.nwb: 2 issues
+2026-12-17 13:57:06,452 [    INFO] [125/370] sub-97/sub-97_ses-20250516T215330_icephys.nwb: 1 issue
+2026-12-17 13:57:07,096 [    INFO] [126/370] sub-20/sub-20_ses-20250516T214928_icephys.nwb: 1 issue
+2026-12-17 13:57:07,428 [    INFO] [127/370] sub-20/sub-20_ses-20250516T215120_icephys.nwb: 1 issue
+2026-12-17 13:57:07,719 [    INFO] [128/370] sub-20/sub-20_ses-20250516T214314_icephys.nwb: 1 issue
+2026-12-17 13:57:08,648 [    INFO] [129/370] sub-20/sub-20_ses-20250516T214746_icephys.nwb: 1 issue
+2026-12-17 13:57:09,274 [    INFO] [130/370] sub-37/sub-37_ses-20250516T214828_icephys.nwb: 1 issue
+2026-12-17 13:57:09,527 [    INFO] [131/370] sub-37/sub-37_ses-20250516T215203_icephys.nwb: 1 issue
+2026-12-17 13:57:10,086 [    INFO] [132/370] sub-92/sub-92_ses-20250516T215325_icephys.nwb: 1 issue
+2026-12-17 13:57:10,607 [    INFO] [133/370] sub-37/sub-37_ses-20250516T215016_icephys.nwb: 1 issue
+2026-12-17 13:57:12,488 [    INFO] [134/370] sub-24/sub-24_ses-20250516T214756_icephys.nwb: 1 issue
+2026-12-17 13:57:12,903 [    INFO] [135/370] sub-24/sub-24_ses-20250516T214325_icephys.nwb: 1 issue
+2026-12-17 13:57:13,970 [    INFO] [136/370] sub-24/sub-24_ses-20250516T214938_icephys.nwb: 1 issue
+2026-12-17 13:57:14,038 [    INFO] [137/370] sub-24/sub-24_ses-20250516T215130_icephys.nwb: 1 issue
+2026-12-17 13:57:14,504 [    INFO] [138/370] sub-28/sub-28_ses-20250516T215140_icephys.nwb: 1 issue
+2026-12-17 13:57:14,550 [    INFO] [139/370] sub-28/sub-28_ses-20250516T214949_icephys.nwb: 1 issue
+2026-12-17 13:57:15,106 [    INFO] [140/370] sub-28/sub-28_ses-20250516T214806_icephys.nwb: 1 issue
+2026-12-17 13:57:15,833 [    INFO] [141/370] sub-28/sub-28_ses-20250516T214335_icephys.nwb: 1 issue
+2026-12-17 13:57:17,096 [    INFO] [142/370] sub-35/sub-35_ses-20250516T215241_icephys.nwb: 1 issue
+2026-12-17 13:57:17,667 [    INFO] [143/370] sub-38/sub-38_ses-20250516T214830_icephys.nwb: 1 issue
+2026-12-17 13:57:18,203 [    INFO] [144/370] sub-38/sub-38_ses-20250516T215205_icephys.nwb: 1 issue
+2026-12-17 13:57:18,849 [    INFO] [145/370] sub-35/sub-35_ses-20250516T214352_icephys.nwb: 1 issue
+2026-12-17 13:57:19,100 [    INFO] [146/370] sub-38/sub-38_ses-20250516T215018_icephys.nwb: 1 issue
+2026-12-17 13:57:20,175 [    INFO] [147/370] sub-35/sub-35_ses-20250516T215008_icephys.nwb: 1 issue
+2026-12-17 13:57:20,616 [    INFO] [148/370] sub-35/sub-35_ses-20250516T214823_icephys.nwb: 1 issue
+2026-12-17 13:57:21,001 [    INFO] [149/370] sub-35/sub-35_ses-20250516T215157_icephys.nwb: 1 issue
+2026-12-17 13:57:22,128 [    INFO] [150/370] sub-30/sub-30_ses-20250516T215237_icephys.nwb: 1 issue
+2026-12-17 13:57:22,478 [    INFO] [151/370] sub-15/sub-15_ses-20250516T215108_icephys.nwb: 1 issue
+2026-12-17 13:57:23,419 [    INFO] [152/370] sub-15/sub-15_ses-20250516T214734_icephys.nwb: 1 issue
+2026-12-17 13:57:23,773 [    INFO] [153/370] sub-15/sub-15_ses-20250516T214914_icephys.nwb: 1 issue
+2026-12-17 13:57:24,381 [    INFO] [154/370] sub-15/sub-15_ses-20250516T214301_icephys.nwb: 1 issue
+2026-12-17 13:57:25,397 [    INFO] [155/370] sub-30/sub-30_ses-20250516T215145_icephys.nwb: 1 issue
+2026-12-17 13:57:25,880 [    INFO] [156/370] sub-30/sub-30_ses-20250516T214340_icephys.nwb: 1 issue
+2026-12-17 13:57:26,344 [    INFO] [157/370] sub-30/sub-30_ses-20250516T214955_icephys.nwb: 1 issue
+2026-12-17 13:57:27,207 [    INFO] [158/370] sub-30/sub-30_ses-20250516T214811_icephys.nwb: 1 issue
+2026-12-17 13:57:27,731 [    INFO] [159/370] sub-8/sub-8_ses-20250516T215051_icephys.nwb: 1 issue
+2026-12-17 13:57:28,785 [    INFO] [160/370] sub-8/sub-8_ses-20250516T214716_icephys.nwb: 1 issue
+2026-12-17 13:57:29,234 [    INFO] [161/370] sub-8/sub-8_ses-20250516T214854_icephys.nwb: 1 issue
+2026-12-17 13:57:29,707 [    INFO] [162/370] sub-8/sub-8_ses-20250516T214245_icephys.nwb: 1 issue
+2026-12-17 13:57:30,365 [    INFO] [163/370] sub-31/sub-31_ses-20250516T215239_icephys.nwb: 1 issue
+2026-12-17 13:57:30,476 [    INFO] [164/370] sub-26/sub-26_ses-20250516T214801_icephys.nwb: 1 issue
+2026-12-17 13:57:31,066 [    INFO] [165/370] sub-26/sub-26_ses-20250516T214330_icephys.nwb: 1 issue
+2026-12-17 13:57:32,416 [    INFO] [166/370] sub-26/sub-26_ses-20250516T214943_icephys.nwb: 1 issue
+2026-12-17 13:57:32,610 [    INFO] [167/370] sub-26/sub-26_ses-20250516T215135_icephys.nwb: 1 issue
+2026-12-17 13:57:33,943 [    INFO] [168/370] sub-31/sub-31_ses-20250516T214342_icephys.nwb: 1 issue
+2026-12-17 13:57:34,201 [    INFO] [169/370] sub-31/sub-31_ses-20250516T215147_icephys.nwb: 1 issue
+2026-12-17 13:57:35,221 [    INFO] [170/370] sub-31/sub-31_ses-20250516T214957_icephys.nwb: 1 issue
+2026-12-17 13:57:35,843 [    INFO] [171/370] sub-14/sub-14_ses-20250516T214912_icephys.nwb: 1 issue
+2026-12-17 13:57:36,297 [    INFO] [172/370] sub-31/sub-31_ses-20250516T214813_icephys.nwb: 1 issue
+2026-12-17 13:57:36,670 [    INFO] [173/370] sub-14/sub-14_ses-20250516T215105_icephys.nwb: 1 issue
+2026-12-17 13:57:37,022 [    INFO] [174/370] sub-61/sub-61_ses-20250516T215302_icephys.nwb: 1 issue
+2026-12-17 13:57:37,173 [    INFO] [175/370] sub-73/sub-73_ses-20250516T215310_icephys.nwb: 1 issue
+2026-12-17 13:57:37,947 [    INFO] [176/370] sub-14/sub-14_ses-20250516T214259_icephys.nwb: 1 issue
+2026-12-17 13:57:38,554 [    INFO] [177/370] sub-14/sub-14_ses-20250516T214731_icephys.nwb: 1 issue
+2026-12-17 13:57:40,526 [    INFO] [178/370] sub-22/sub-22_ses-20250516T215125_icephys.nwb: 1 issue
+2026-12-17 13:57:41,301 [    INFO] [179/370] sub-22/sub-22_ses-20250516T214751_icephys.nwb: 1 issue
+2026-12-17 13:57:41,857 [    INFO] [180/370] sub-22/sub-22_ses-20250516T214321_icephys.nwb: 1 issue
+2026-12-17 13:57:42,134 [    INFO] [181/370] sub-22/sub-22_ses-20250516T214933_icephys.nwb: 1 issue
+2026-12-17 13:57:42,277 [    INFO] [182/370] sub-29/sub-29_ses-20250516T214337_icephys.nwb: 1 issue
+2026-12-17 13:57:43,166 [    INFO] [183/370] sub-29/sub-29_ses-20250516T215142_icephys.nwb: 1 issue
+2026-12-17 13:57:43,746 [    INFO] [184/370] sub-29/sub-29_ses-20250516T214952_icephys.nwb: 1 issue
+2026-12-17 13:57:44,247 [    INFO] [185/370] sub-29/sub-29_ses-20250516T214808_icephys.nwb: 1 issue
+2026-12-17 13:57:44,997 [    INFO] [186/370] sub-21/sub-21_ses-20250516T215230_icephys.nwb: 1 issue
+2026-12-17 13:57:45,614 [    INFO] [187/370] sub-42/sub-42_ses-20250516T215028_icephys.nwb: 1 issue
+2026-12-17 13:57:46,427 [    INFO] [188/370] sub-88/sub-88_ses-20250516T215321_icephys.nwb: 1 issue
+2026-12-17 13:57:46,894 [    INFO] [189/370] sub-101/sub-101_ses-20250516T215332_icephys.nwb: 1 issue
+2026-12-17 13:57:46,914 [    INFO] [190/370] sub-21/sub-21_ses-20250516T215122_icephys.nwb: 1 issue
+2026-12-17 13:57:46,929 [    INFO] [191/370] sub-21/sub-21_ses-20250516T214749_icephys.nwb: 1 issue
+2026-12-17 13:57:47,552 [    INFO] [192/370] sub-21/sub-21_ses-20250516T214930_icephys.nwb: 1 issue
+2026-12-17 13:57:48,432 [    INFO] [193/370] sub-21/sub-21_ses-20250516T214318_icephys.nwb: 1 issue
+2026-12-17 13:57:48,597 [    INFO] [194/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/dataset_description.json: 19 issues
+2026-12-17 13:57:48,707 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:48,707 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-17 13:57:48,758 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:48,759 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-17 13:57:49,214 [    INFO] [195/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/VFA.json: 2 issues
+2026-12-17 13:57:49,291 [    INFO] [196/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/dataset_description.json: 23 issues
+2026-12-17 13:57:49,377 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:49,405 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:50,040 [    INFO] [197/370] sub-9/sub-9_ses-20250516T214857_icephys.nwb: 1 issue
+2026-12-17 13:57:50,351 [    INFO] [198/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.tsv: 1 issue
+2026-12-17 13:57:50,442 [    INFO] [199/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/participants.json: 1 issue
+2026-12-17 13:57:50,545 [    INFO] [200/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/dataset_description.json: 115 issues
+2026-12-17 13:57:50,653 [    INFO] [201/370] sub-9/sub-9_ses-20250516T214718_icephys.nwb: 1 issue
+2026-12-17 13:57:50,729 [    INFO] [202/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/README: 1 issue
+2026-12-17 13:57:52,049 [    INFO] [203/370] sub-9/sub-9_ses-20250516T214247_icephys.nwb: 1 issue
+2026-12-17 13:57:52,135 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:52,141 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:52,246 [    INFO] [204/370] sub-9/sub-9_ses-20250516T215053_icephys.nwb: 1 issue
+2026-12-17 13:57:52,587 [    INFO] [205/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.tsv: 1 issue
+2026-12-17 13:57:52,663 [    INFO] [206/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.tsv: OK
+2026-12-17 13:57:52,740 [    INFO] [207/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/participants.json: 1 issue
+2026-12-17 13:57:52,824 [    INFO] [208/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/samples.json: 1 issue
+2026-12-17 13:57:52,908 [    INFO] [209/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/dataset_description.json: 51 issues
+2026-12-17 13:57:52,989 [    INFO] [210/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/README: OK
+2026-12-17 13:57:53,475 [    INFO] [211/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/dataset_description.json: 15 issues
+2026-12-17 13:57:53,551 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:53,555 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:53,996 [    INFO] [212/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.tsv: 1 issue
+2026-12-17 13:57:54,072 [    INFO] [213/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/participants.json: 1 issue
+2026-12-17 13:57:54,148 [    INFO] [214/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/dataset_description.json: 113 issues
+2026-12-17 13:57:54,227 [    INFO] [215/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/README: OK
+2026-12-17 13:57:54,307 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:54,315 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:54,788 [    INFO] [216/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.tsv: 1 issue
+2026-12-17 13:57:54,864 [    INFO] [217/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.tsv: OK
+2026-12-17 13:57:54,945 [    INFO] [218/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/participants.json: 1 issue
+2026-12-17 13:57:55,024 [    INFO] [219/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/samples.json: 1 issue
+2026-12-17 13:57:55,107 [    INFO] [220/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/dataset_description.json: 147 issues
+2026-12-17 13:57:55,194 [    INFO] [221/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/README: OK
+2026-12-17 13:57:55,703 [    INFO] [222/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/dataset_description.json: 104 issues
+2026-12-17 13:57:55,784 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:55,788 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:55,792 [    INFO] [223/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/README: OK
+2026-12-17 13:57:55,874 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:55,879 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:56,330 [    INFO] [224/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.tsv: 1 issue
+2026-12-17 13:57:56,405 [    INFO] [225/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/acq-epi_T1w.json: 2 issues
+2026-12-17 13:57:56,483 [    INFO] [226/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/participants.json: 1 issue
+2026-12-17 13:57:56,560 [    INFO] [227/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/dataset_description.json: 34 issues
+2026-12-17 13:57:56,640 [    INFO] [228/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/README: OK
+2026-12-17 13:57:56,715 [    INFO] [229/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/CHANGES: OK
+2026-12-17 13:57:56,797 [    INFO] [230/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/sub-cbm010_scans.tsv: 1 issue
+2026-12-17 13:57:56,883 [    INFO] [231/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/sub-cbm005_scans.tsv: 1 issue
+2026-12-17 13:57:56,967 [    INFO] [232/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/sub-cbm008_scans.tsv: 1 issue
+2026-12-17 13:57:57,047 [    INFO] [233/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/sub-cbm002_scans.tsv: 1 issue
+2026-12-17 13:57:57,124 [    INFO] [234/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/sub-cbm017_scans.tsv: 1 issue
+2026-12-17 13:57:57,206 [    INFO] [235/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/sub-cbm014_scans.tsv: 1 issue
+2026-12-17 13:57:57,285 [    INFO] [236/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/sub-cbm004_scans.tsv: 1 issue
+2026-12-17 13:57:57,360 [    INFO] [237/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/sub-cbm003_scans.tsv: 1 issue
+2026-12-17 13:57:57,440 [    INFO] [238/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/sub-cbm012_scans.tsv: 1 issue
+2026-12-17 13:57:57,522 [    INFO] [239/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/sub-cbm007_scans.tsv: 1 issue
+2026-12-17 13:57:57,606 [    INFO] [240/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/sub-cbm018_scans.tsv: 1 issue
+2026-12-17 13:57:57,686 [    INFO] [241/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/sub-cbm011_scans.tsv: 1 issue
+2026-12-17 13:57:57,765 [    INFO] [242/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/sub-cbm009_scans.tsv: 1 issue
+2026-12-17 13:57:57,842 [    INFO] [243/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/sub-cbm016_scans.tsv: 1 issue
+2026-12-17 13:57:57,921 [    INFO] [244/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/sub-cbm006_scans.tsv: 1 issue
+2026-12-17 13:57:58,002 [    INFO] [245/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/sub-cbm019_scans.tsv: 1 issue
+2026-12-17 13:57:58,081 [    INFO] [246/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/sub-cbm013_scans.tsv: 1 issue
+2026-12-17 13:57:58,170 [    INFO] [247/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/sub-cbm020_scans.tsv: 1 issue
+2026-12-17 13:57:58,254 [    INFO] [248/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/sub-cbm001_scans.tsv: 1 issue
+2026-12-17 13:57:58,333 [    INFO] [249/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/sub-cbm015_scans.tsv: 1 issue
+2026-12-17 13:57:58,413 [    INFO] [250/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.json: 1 issue
+2026-12-17 13:57:58,493 [    INFO] [251/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/sub-01_sessions.tsv: OK
+2026-12-17 13:57:58,573 [    INFO] [252/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/sub-01_scans.tsv: 1 issue
+2026-12-17 13:57:58,652 [    INFO] [253/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-error-examples/invalid_asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg: OK
+2026-12-17 13:57:58,736 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:57:58,738 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:57:58,740 [    INFO] [254/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T2w.json: 2 issues
+2026-12-17 13:57:58,817 [    INFO] [255/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/anat/sub-100307_T1w.json: 2 issues
+2026-12-17 13:57:58,899 [    INFO] [256/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/hcp_example_bids/sub-100307/fmap/sub-100307_acq-forT1w_phasediff.json: 2 issues
+2026-12-17 13:57:58,981 [    INFO] [257/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/dataset_description.json: OK
+2026-12-17 13:57:59,061 [    INFO] [258/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-2_VFA.json: 2 issues
+2026-12-17 13:57:59,141 [    INFO] [259/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/anat/sub-01_flip-1_VFA.json: 2 issues
+2026-12-17 13:57:59,222 [    INFO] [260/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr1_TB1AFI.json: 2 issues
+2026-12-17 13:57:59,305 [    INFO] [261/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/sub-01/fmap/sub-01_acq-tr2_TB1AFI.json: 2 issues
+2026-12-17 13:57:59,386 [    INFO] [262/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_channels.tsv: OK
+2026-12-17 13:57:59,464 [    INFO] [263/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_eeg.json: 2 issues
+2026-12-17 13:57:59,543 [    INFO] [264/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm010/eeg/sub-cbm010_task-protmap_events.tsv: 2 issues
+2026-12-17 13:57:59,625 [    INFO] [265/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_channels.tsv: OK
+2026-12-17 13:57:59,703 [    INFO] [266/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_eeg.json: 2 issues
+2026-12-17 13:57:59,780 [    INFO] [267/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm005/eeg/sub-cbm005_task-protmap_events.tsv: 2 issues
+2026-12-17 13:57:59,860 [    INFO] [268/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_events.tsv: 2 issues
+2026-12-17 13:57:59,945 [    INFO] [269/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_channels.tsv: OK
+2026-12-17 13:58:00,025 [    INFO] [270/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm008/eeg/sub-cbm008_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:00,108 [    INFO] [271/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_channels.tsv: OK
+2026-12-17 13:58:00,188 [    INFO] [272/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:00,271 [    INFO] [273/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm002/eeg/sub-cbm002_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:00,356 [    INFO] [274/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_channels.tsv: OK
+2026-12-17 13:58:00,442 [    INFO] [275/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:00,523 [    INFO] [276/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm017/eeg/sub-cbm017_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:00,609 [    INFO] [277/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_channels.tsv: OK
+2026-12-17 13:58:00,692 [    INFO] [278/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:00,774 [    INFO] [279/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm014/eeg/sub-cbm014_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:00,861 [    INFO] [280/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:00,947 [    INFO] [281/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_channels.tsv: OK
+2026-12-17 13:58:01,029 [    INFO] [282/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm004/eeg/sub-cbm004_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:01,118 [    INFO] [283/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:01,201 [    INFO] [284/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:01,284 [    INFO] [285/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm003/eeg/sub-cbm003_task-protmap_channels.tsv: OK
+2026-12-17 13:58:01,368 [    INFO] [286/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:01,450 [    INFO] [287/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:01,531 [    INFO] [288/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm012/eeg/sub-cbm012_task-protmap_channels.tsv: OK
+2026-12-17 13:58:01,618 [    INFO] [289/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:01,703 [    INFO] [290/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_channels.tsv: OK
+2026-12-17 13:58:01,787 [    INFO] [291/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm007/eeg/sub-cbm007_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:01,874 [    INFO] [292/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:01,958 [    INFO] [293/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:02,043 [    INFO] [294/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm018/eeg/sub-cbm018_task-protmap_channels.tsv: OK
+2026-12-17 13:58:02,128 [    INFO] [295/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:02,210 [    INFO] [296/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_channels.tsv: OK
+2026-12-17 13:58:02,296 [    INFO] [297/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm011/eeg/sub-cbm011_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:02,386 [    INFO] [298/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:02,470 [    INFO] [299/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_channels.tsv: OK
+2026-12-17 13:58:02,555 [    INFO] [300/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm009/eeg/sub-cbm009_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:02,643 [    INFO] [301/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_channels.tsv: OK
+2026-12-17 13:58:02,729 [    INFO] [302/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:02,816 [    INFO] [303/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm016/eeg/sub-cbm016_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:02,906 [    INFO] [304/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:02,987 [    INFO] [305/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:03,073 [    INFO] [306/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm006/eeg/sub-cbm006_task-protmap_channels.tsv: OK
+2026-12-17 13:58:03,162 [    INFO] [307/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:03,247 [    INFO] [308/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:03,329 [    INFO] [309/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm019/eeg/sub-cbm019_task-protmap_channels.tsv: OK
+2026-12-17 13:58:03,422 [    INFO] [310/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:03,508 [    INFO] [311/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_channels.tsv: OK
+2026-12-17 13:58:03,591 [    INFO] [312/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm013/eeg/sub-cbm013_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:03,681 [    INFO] [313/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:03,761 [    INFO] [314/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_channels.tsv: OK
+2026-12-17 13:58:03,846 [    INFO] [315/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm020/eeg/sub-cbm020_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:03,931 [    INFO] [316/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_channels.tsv: OK
+2026-12-17 13:58:04,012 [    INFO] [317/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:04,095 [    INFO] [318/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm001/eeg/sub-cbm001_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:04,174 [    INFO] [319/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_events.tsv: 2 issues
+2026-12-17 13:58:04,256 [    INFO] [320/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_eeg.json: 2 issues
+2026-12-17 13:58:04,341 [    INFO] [321/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/eeg_cbm/sub-cbm015/eeg/sub-cbm015_task-protmap_channels.tsv: OK
+2026-12-17 13:58:04,419 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:58:04,420 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:58:04,422 [    INFO] [322/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_tb1tfl/sub-01/fmap/sub-01_acq-anat_TB1TFL.json: 2 issues
+2026-12-17 13:58:04,503 [    INFO] [323/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-03_SPIM.json: 2 issues
+2026-12-17 13:58:04,583 [    INFO] [324/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:04,672 [    INFO] [325/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:04,756 [    INFO] [326/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.json: 1 issue
+2026-12-17 13:58:04,839 [    INFO] [327/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.json: 1 issue
+2026-12-17 13:58:04,921 [    INFO] [328/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.json: 1 issue
+2026-12-17 13:58:05,009 [    INFO] [329/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.json: 1 issue
+2026-12-17 13:58:05,092 [    INFO] [330/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-02_SPIM.json: 1 issue
+2026-12-17 13:58:05,177 [    INFO] [331/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-04_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:05,256 [    INFO] [332/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_photo.png: OK
+2026-12-17 13:58:05,336 [    INFO] [333/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_photo.png: OK
+2026-12-17 13:58:05,419 [    INFO] [334/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-01_SPIM.json: 2 issues
+2026-12-17 13:58:05,501 [    INFO] [335/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:05,585 [    INFO] [336/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-02_SPIM.json: 1 issue
+2026-12-17 13:58:05,666 [    INFO] [337/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.json: 1 issue
+2026-12-17 13:58:05,748 [    INFO] [338/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-A_stain-LFB_chunk-04_SPIM.json: 1 issue
+2026-12-17 13:58:05,833 [    INFO] [339/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-01_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:05,916 [    INFO] [340/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SPIM/sub-01/micr/sub-01_sample-B_stain-LFB_chunk-03_SPIM.ome.tif: 20 issues
+2026-12-17 13:58:05,999 [    INFO] [341/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.nii.gz: 27 issues
+2026-12-17 13:58:06,086 [    INFO] [342/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.json: 1 issue
+2026-12-17 13:58:06,170 [    INFO] [343/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asl.nii.gz: 39 issues
+2026-12-17 13:58:06,253 [    INFO] [344/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_aslcontext.tsv: OK
+2026-12-17 13:58:06,337 [    INFO] [345/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_asllabeling.jpg: OK
+2026-12-17 13:58:06,419 [    INFO] [346/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/perf/sub-Sub1_m0scan.json: 1 issue
+2026-12-17 13:58:06,505 [    INFO] [347/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.nii.gz: 23 issues
+2026-12-17 13:58:06,582 [    INFO] [348/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/asl003/sub-Sub1/anat/sub-Sub1_T1w.json: 1 issue
+2026-12-17 13:58:06,663 [    INFO] [349/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/sub-emptyroom_ses-19210819_scans.tsv: 1 issue
+2026-12-17 13:58:06,749 [    INFO] [350/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_meg.json: 2 issues
+2026-12-17 13:58:06,831 [    INFO] [351/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_events.tsv: 2 issues
+2026-12-17 13:58:06,916 [    INFO] [352/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_acq-calibration_meg.dat: OK
+2026-12-17 13:58:07,004 [    INFO] [353/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_coordsystem.json: 3 issues
+2026-12-17 13:58:07,095 [    INFO] [354/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/meg/sub-01_task-audiovisual_run-01_channels.tsv: OK
+2026-12-17 13:58:07,178 [    INFO] [355/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_T1w.json: 2 issues
+2026-12-17 13:58:07,261 [    INFO] [356/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_THISSUFFIXISNOTVALID.json: 3 issues
+2026-12-17 13:58:07,341 [    INFO] [357/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-01/anat/sub-01_FLASH.json: 2 issues
+2026-12-17 13:58:07,425 [    INFO] [358/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.png: 16 issues
+2026-12-17 13:58:07,508 [    INFO] [359/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SEM.json: 1 issue
+2026-12-17 13:58:07,600 [    INFO] [360/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-01/micr/sub-01_ses-01_sample-A_SPIM.json: 2 issues
+2026-12-17 13:58:07,691 [    INFO] [361/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/micr_SEMzarr/sub-01/ses-02/micr/sub-01_ses-02_sample-A_SEM.png: 16 issues
+2026-12-17 13:58:07,783 [    INFO] [362/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.json: 1 issue
+2026-12-17 13:58:07,869 [    INFO] [363/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.json: 1 issue
+2026-12-17 13:58:07,953 [    INFO] [364/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_pet.nii.gz: 64 issues
+2026-12-17 13:58:08,031 [    INFO] [365/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/pet/sub-01_ses-01_recording-manual_blood.tsv: 10 issues
+2026-12-17 13:58:08,113 [    INFO] [366/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/pet003/sub-01/ses-01/anat/sub-01_ses-01_T1w.nii: 23 issues
+2026-12-17 13:58:08,211 [    INFO] [367/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_channels.tsv: OK
+2026-12-17 13:58:08,297 [    INFO] [368/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/ds000248/sub-emptyroom/ses-19210819/meg/sub-emptyroom_ses-19210819_task-noise_meg.json: 2 issues
+2026-12-17 13:58:08,384 [    INFO] [369/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/anat/sub-01_M0map.json: OK
+2026-12-17 13:58:08,471 [    INFO] [370/370] dandi-env/Lib/site-packages/bidsschematools/tests/data/bids-examples/qmri_vfa/derivatives/qMRLab/sub-01/fmap/sub-01_TB1map.json: OK
+2026-12-17 13:58:09,895 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1193
+By severity:
+  ERROR: 224
+  WARNING: 202
+  HINT: 397
+  INFO: 370
+By validator:
+  bids-validator-deno: 621
+  dandi: 370
+  nwbinspector: 202
+By standard:
+  BIDS: 621
+  DANDI-LAYOUT: 370
+  N/A: 202
+2026-12-17 13:58:09,896 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.55.29Z-4032.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-17 13:58:10,883 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.58.10Z-55174.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001452/001452/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001452/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-17T13:58:14+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001452 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001452 --output ./derivatives bash './code/run.sh' '.' '001452' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001452/draft/dandiset.yaml?versionId=Nrc4_ldi7F1hl8vEOkDxm4vz3nEONJih'
+Log files location: ./logs/duct_
+Wall Clock Time: 170.882 sec
+Memory Peak Usage (RSS): 2.4 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 352.3 GB
+Memory Peak Percentage: 13.50%
+Memory Average Percentage: 10.55%
+CPU Peak Usage: 500.30%
+Average CPU Usage: 217.39%
+
